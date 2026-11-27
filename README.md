@@ -16,13 +16,15 @@ Once the SCR is turned ON, it remains in the ON state even after the gate curren
 The SCR V-I characteristic consists of forward blocking, forward conduction and reverse blocking regions. In the forward blocking region, only a small leakage current flows. After triggering, the SCR enters the forward conduction region, where the current increases substantially while the voltage across the device is low. In reverse bias, only a small reverse leakage current flows until breakdown.
 4. PIN DIAGRAM / SYMBOL
 SCR terminals:  Anode (A)   |   Gate (G)   |   Cathode (K)
-5. CIRCUIT CONNECTION
+5. CIRCUIT CONNECTION<img width="988" height="481" alt="image" src="https://github.com/user-attachments/assets/e1a041f4-a387-4538-b0ac-6876f4bec63f" />
+
 
 6. 
 The main anode-cathode circuit consists of the regulated DC supply, a 1 kΩ series resistor, an ammeter and the SCR. A voltmeter is connected across the SCR to measure VAK. A separate regulated supply is connected through a 1 kΩ resistor to the gate, with a gate ammeter to measure IG.
  
 Reference circuit diagram from the supplied lab record.
-6. CHARACTERISTIC CURVE
+6. CHARACTERISTIC CURVE<img width="998" height="515" alt="image" src="https://github.com/user-attachments/assets/20a33d1f-a2ba-457e-9d82-5495836c7cd3" />
+
 
 
 
